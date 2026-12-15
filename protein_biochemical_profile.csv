@@ -1,0 +1,16 @@
+Protein_ID,Organism,Length_aa,Mol_Weight_kDa,Isoelectric_Point_pI,Instability_Index,Stability,GRAVY
+WP_530270347.1,unclassified Nocardia,166,18.77,5.95,49.75,Unstable,-0.343
+WP_530268645.1,unclassified Nocardia,160,17.61,5.91,34.06,Stable,-0.178
+WP_397862516.1,Streptomyces,152,16.57,5.62,24.42,Stable,-0.307
+WP_397853731.1,Streptomyces,185,19.81,4.93,34.86,Stable,-0.281
+WP_356576169.1,unclassified Streptomyces,154,17.58,6.84,36.23,Stable,-0.484
+WP_329135869.1,unclassified Streptomyces,159,17.54,5.45,44.65,Unstable,-0.5
+WP_532196533.1,unclassified Variovorax,166,18.26,5.75,33.19,Stable,-0.462
+WP_532121925.1,unclassified Sphingopyxis,154,17.0,5.14,29.79,Stable,-0.208
+WP_532021518.1,unclassified Pedobacter,162,18.27,5.01,25.65,Stable,-0.373
+WP_531979370.1,unclassified Pedobacter,184,20.33,4.75,39.7,Stable,-0.364
+WP_531971126.1,unclassified Pedobacter,184,20.4,4.7,42.47,Unstable,-0.401
+WP_531894160.1,unclassified Myxococcus,178,20.11,6.24,35.51,Stable,-0.654
+WP_531888478.1,unclassified Mucilaginibacter,179,19.92,4.81,29.58,Stable,-0.427
+WP_531859943.1,unclassified Janthinobacterium,165,18.51,4.71,19.03,Stable,-0.409
+WP_531795776.1,unclassified Labilithrix,164,18.36,4.74,17.54,Stable,-0.279

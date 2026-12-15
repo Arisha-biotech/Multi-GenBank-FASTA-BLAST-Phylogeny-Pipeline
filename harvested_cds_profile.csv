@@ -1,0 +1,40 @@
+Gene_ID,Plasmid,Gene_Name,Product,Length_bp,GC_Percent
+CP171649.1_CDS_3,CP171649.1,unknown_3,replication initiation protein,951,36.17
+CP171649.1_CDS_5,CP171649.1,unknown_5,hypothetical protein,414,41.06
+CP171649.1_CDS_7,CP171649.1,unknown_7,DEAD/DEAH box helicase,4923,44.38
+CP171649.1_CDS_9,CP171649.1,unknown_9,mobilization protein MobX,585,49.74
+CP171649.1_CDS_11,CP171649.1,mobA,mobilization protein MobA,1116,54.12
+CP171649.1_CDS_13,CP171649.1,traD,conjugal transfer protein TraD,468,50.21
+CP171649.1_CDS_15,CP171649.1,unknown_15,ATP-binding cassette domain-containing protein,1572,62.4
+CP171649.1_CDS_17,CP171649.1,unknown_17,type II restriction endonuclease,291,56.36
+CP171649.1_CDS_19,CP171649.1,unknown_19,IS110-like element IS4321 family transposase,1005,48.16
+CP185707.1_CDS_3,CP185707.1,unknown_3,hypothetical protein,522,45.02
+CP185707.1_CDS_5,CP185707.1,unknown_5,helix-turn-helix domain-containing protein,261,46.36
+CP185707.1_CDS_7,CP185707.1,unknown_7,hypothetical protein,336,47.02
+CP185707.1_CDS_9,CP185707.1,unknown_9,major capsid protein,1047,48.62
+CP185707.1_CDS_11,CP185707.1,unknown_11,hypothetical protein,252,44.84
+CP185707.1_CDS_13,CP185707.1,unknown_13,phage baseplate protein,804,46.39
+CP185707.1_CDS_15,CP185707.1,unknown_15,hypothetical protein,459,48.58
+CP185707.1_CDS_17,CP185707.1,unknown_17,tape measure protein,2127,49.18
+CP185707.1_CDS_19,CP185707.1,unknown_19,hypothetical protein,189,39.15
+CP185707.1_CDS_21,CP185707.1,unknown_21,hypothetical protein,384,37.5
+CP185707.1_CDS_23,CP185707.1,unknown_23,hypothetical protein,444,47.07
+CP185707.1_CDS_25,CP185707.1,unknown_25,hypothetical protein,489,40.7
+CP185707.1_CDS_27,CP185707.1,unknown_27,hypothetical protein,147,33.33
+CP185707.1_CDS_29,CP185707.1,unknown_29,helix-turn-helix domain-containing protein,897,39.46
+CP185707.1_CDS_31,CP185707.1,unknown_31,hypothetical protein,216,40.74
+CP185707.1_CDS_33,CP185707.1,unknown_33,hypothetical protein,150,40.0
+NZ_CP151035.1_CDS_3,NZ_CP151035.1,unknown_3,Rop family plasmid primer RNA-binding protein,192,52.08
+NZ_CP151035.1_CDS_5,NZ_CP151035.1,mobC,MobC family plasmid mobilization relaxosome protein,324,61.73
+NZ_CP151035.1_CDS_7,NZ_CP151035.1,mbeA,plasmid mobilization relaxase MbeA,1554,53.93
+NZ_CP151035.1_CDS_9,NZ_CP151035.1,unknown_9,AAA family ATPase,1260,35.71
+NZ_CP151035.1_CDS_11,NZ_CP151035.1,unknown_11,hypothetical protein,438,39.27
+NZ_CP151035.1_CDS_13,NZ_CP151035.1,unknown_13,replication initiation protein,114,55.26
+NZ_CP176487.1_CDS_3,NZ_CP176487.1,unknown_3,replication initiation protein,915,54.75
+NZ_CP176487.1_CDS_5,NZ_CP176487.1,unknown_5,hypothetical protein,399,49.12
+NZ_CP176487.1_CDS_7,NZ_CP176487.1,unknown_7,MobA/MobL family protein,927,52.86
+NZ_CP176487.1_CDS_9,NZ_CP176487.1,unknown_9,hypothetical protein,534,50.0
+NZ_CP176487.1_CDS_11,NZ_CP176487.1,unknown_11,hypothetical protein,201,41.29
+NZ_CP176487.1_CDS_13,NZ_CP176487.1,unknown_13,IS1 family transposase,699,52.22
+NZ_CP176487.1_CDS_15,NZ_CP176487.1,unknown_15,OXA-48 family carbapenem-hydrolyzing class D beta-lactamase OXA-48,798,44.49
+NZ_CP176487.1_CDS_17,NZ_CP176487.1,unknown_17,IS1-like element IS1B family transposase,699,54.51
