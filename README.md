@@ -28,12 +28,19 @@ Part 2: Multi-DNA GenBank Feature Extraction, FASTA Conversion & Phylogenetics
 Files in This Repository
 
 •Multi_GenBank_FASTA_BLAST_Phylogeny_Pipeline.ipynb — Complete Jupyter/Colab notebook with step-by-step explanations, code, and outputs.
+
 • mtb_hypothetical.gp — Multi-protein GenBank file containing 15 bacterial protein records.
+
 • multi_plasmids.gb — Multi-DNA GenBank file containing 5 complete E. coli plasmid genomes.
+
 • full_plasmids.fasta & harvested_cds.fasta — Converted Multi-FASTA files of full plasmids and 39 extracted coding sequences.
+
 • protein_biochemical_profile.csv & harvested_cds_profile.csv — Summary tables of protein properties and gene GC percentages.
+
 • blast_result.xml & dna_blast_result.xml — Saved NCBI BLASTp and BLASTn XML alignment outputs.
+
 • plasmid_phylogeny.nwk — Newick format file of the UPGMA plasmid phylogenetic tree.
+
 • protein_biochemical_plot.png, amino_acid_composition.png, & plasmid_phylogenetic_tree.png — High-resolution figures generated during the analysis.
 
 Tools & Libraries Used
