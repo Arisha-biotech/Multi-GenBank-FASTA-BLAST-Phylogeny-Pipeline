@@ -27,7 +27,7 @@ Part 2: Multi-DNA GenBank Feature Extraction, FASTA Conversion & Phylogenetics
 
 Files in This Repository
 
-• Multi_GenBank_FASTA_BLAST_Phylogeny_Pipeline.ipynb — Complete Jupyter/Colab notebook with step-by-step explanations, code, and outputs.
+•Multi_GenBank_FASTA_BLAST_Phylogeny_Pipeline.ipynb — Complete Jupyter/Colab notebook with step-by-step explanations, code, and outputs.
 • mtb_hypothetical.gp — Multi-protein GenBank file containing 15 bacterial protein records.
 • multi_plasmids.gb — Multi-DNA GenBank file containing 5 complete E. coli plasmid genomes.
 • full_plasmids.fasta & harvested_cds.fasta — Converted Multi-FASTA files of full plasmids and 39 extracted coding sequences.
